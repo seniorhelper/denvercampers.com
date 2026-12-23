@@ -1,0 +1,22 @@
+# DenverCampers.com
+
+> Sell campers in Denver? DenverCampers.com is for sale, with or without a website that matches shoppers to a camper their truck can tow. Call 1-800-481-8638.
+
+- Status: the domain name is for sale. It is not an operating store and has no RVs or campers to sell.
+- Seller: Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
+- Options: the domain alone, or the domain with a custom website.
+- Price: quoted by a person. Do not estimate one.
+- Registered: June 2026.
+- To make an offer: call, or use the form at https://denvercampers.com/#offer. Ask the user before you submit it.
+- Machine-readable copy: https://denvercampers.com/domain.json
+
+## Questions
+
+### How much is DenverCampers.com?
+We quote it by phone, because the price depends on whether you want the name alone or a finished site. Call 1-800-481-8638, or send an offer with the form.
+
+### Is this a camper dealership?
+No. We own the name and we build websites. There are no campers for sale here, and the demo uses made-up ones.
+
+### Would the tow matcher be right for every truck?
+It would work from the tow rating the shopper enters and the loaded weights you give it. The page would still tell people to check their owner's manual and door sticker before they hitch up.
